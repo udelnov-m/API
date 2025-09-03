@@ -1,0 +1,11 @@
+{
+  "name": "qiwi-testing",
+  "version": "1.0.0",
+  "description": "Тестовое задание Qiwi Payout API",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.38.0"
+  }
+}
